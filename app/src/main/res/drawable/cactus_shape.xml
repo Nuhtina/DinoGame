@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Основной стебель -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#008000" />
+            <size android:width="20dp" android:height="70dp" />
+        </shape>
+    </item>
+
+    <!-- Левый отросток -->
+    <item android:left="-10dp" android:top="15dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#008000" />
+            <size android:width="25dp" android:height="15dp" />
+        </shape>
+    </item>
+
+    <!-- Правый отросток -->
+    <item android:right="-10dp" android:top="35dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#008000" />
+            <size android:width="25dp" android:height="15dp" />
+        </shape>
+    </item>
+
+    <!-- Верхний отросток -->
+    <item android:left="-5dp" android:top="-10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#008000" />
+            <size android:width="30dp" android:height="15dp" />
+        </shape>
+    </item>
+
+</layer-list>
